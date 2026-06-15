@@ -1,0 +1,32 @@
+# DSD - Defensive Security Dashboard
+# Python 3.10+ required
+
+# GUI Framework
+PySide6>=6.6.0
+
+# Network scanning (python-nmap wraps the local nmap binary)
+python-nmap>=0.7.1
+
+# Packet capture analysis
+scapy>=2.5.0
+
+# PDF report generation
+reportlab>=4.0.0
+
+# Markdown support
+markdown>=3.5.0
+
+# Database (built into Python — listed for clarity)
+# sqlite3  # stdlib
+
+# Date/time utilities (stdlib)
+# datetime  # stdlib
+
+# Data handling
+python-dateutil>=2.8.2
+
+# Optional: pyshark for pcap (requires tshark/Wireshark)
+# pyshark>=0.6
+
+# Plotting / charts (optional, for future expansion)
+# matplotlib>=3.7.0
